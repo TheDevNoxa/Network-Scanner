@@ -15,7 +15,6 @@ Scanner de réseau et de ports écrit en Python — projet éducatif réalisé d
 ```bash
 git clone https://github.com/thedevnoxa/net-scanner
 cd net-scanner
-pip install -r requirements.txt
 ```
 
 ## Utilisation
